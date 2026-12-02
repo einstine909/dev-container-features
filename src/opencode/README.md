@@ -15,7 +15,7 @@ Installs OpenCode, with autostart capabilities
 
 | Options Id | Description | Type | Default Value |
 |-----|-----|-----|-----|
-| autostart | Starts OpenCode automatically | boolean | false |
+
 
 
 
